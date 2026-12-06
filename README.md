@@ -53,7 +53,6 @@ most of my code goes.
 | | Project | |
 |---|---|---|
 | 🐈 | [**whisker**](https://github.com/SoucaThomas/whisker) | Header-only, immediate-mode C++ UI engine with flexbox layout, Tailwind-style tokens and a bring-your-own renderer |
-| 🐆 | [**lynx**](https://github.com/SoucaThomas/lynx) | A from-scratch flight controller for a bigger, Reaper-class fixed-wing, written in C on bare-metal STM32 with no HAL (early days) |
 | 👾 | [**chip8**](https://github.com/SoucaThomas/chip8) | A CHIP-8 emulator in C++ |
 
 Also: a member of the software & avionics team at **Redshift UBB**, the student
